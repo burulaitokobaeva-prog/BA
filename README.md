@@ -2,7 +2,6 @@
 
 Final project, Business Analytics. I analyse the CRM of a B2B software sales team with SQL and give recommendations to the Head of Sales.
 
-**📄 [Read the manager memo (PDF)](Manager_Memo.pdf)**   <!-- ← file name must match the PDF in this repository -->
 
 ## Business context
 A B2B software company sells to companies in 11 industries across Europe through SDRs (lead qualification) and Account Executives (closing). The CRM holds 2,000 deals created between May 2024 and April 2025. The question for this project: **where does the sales team win, where does it lose, and what should the Head of Sales change?**
